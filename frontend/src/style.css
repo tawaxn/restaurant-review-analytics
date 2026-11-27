@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+    --color-primary: #14532D;
+    --color-secondary: #16A34A;
+    --color-gold: #D4AF37;
+    --color-background: #F5F7FA;
+    --color-text-primary: #1F2937;
+    --color-text-secondary: #6B7280;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #F5F7FA;
+}
+
+#app {
+    width: 100%;
+    min-height: 100vh;
+}
